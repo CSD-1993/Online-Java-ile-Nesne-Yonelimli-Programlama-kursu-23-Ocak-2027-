@@ -1,4 +1,4 @@
-# Online Java ile Nesne Yönelimli Programlama Kursu - 12 Aralık 2026 Kurs İçeriği (220 Saat)
+# Online Java ile Nesne Yönelimli Programlama Kursu - 23 Ocak 2027 Kurs İçeriği (220 Saat)
 
 ## Temel kavramlar
 + Java ortamı
